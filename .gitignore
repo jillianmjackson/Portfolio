@@ -7,3 +7,7 @@ assets/fonts/IvoryTrial-*
 
 # Microsoft Office lock files (created while a doc is open)
 ~$*
+
+# Cover letters — local only, never commit
+assets/*CoverLetter.pdf
+job-tracker.jsx
